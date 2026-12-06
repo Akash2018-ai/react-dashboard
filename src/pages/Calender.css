@@ -1,0 +1,32 @@
+.calendar {
+    width: 300px;
+    margin: auto;
+    text-align: center;
+  
+  }
+  
+  .calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 5px;
+  }
+  
+  .calendar-day-header,
+  .calendar-day {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+  }
+  
+  .empty-day {
+    background-color:burlywood;
+  }
+
+  
